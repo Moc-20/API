@@ -1,0 +1,23 @@
+# Sensitive SSL files
+server.key
+server.crt
+server.csr
+
+# Local database and backups
+db.sqlite3
+backup.json
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
