@@ -7,9 +7,9 @@ IPT Connectly is a Django and Django REST Framework (DRF) API-based middleware a
 
 ## Documentation, Diagrams & Testing
 
-- **Diagrams:** [View System, CRUD & RBAC Diagrams]((https://docs.google.com/document/d/1LLPYiV2IG_u8lWGmDcS0JXQN92R0vcM4k9FAb-JvK0Q/edit?usp=sharing))
-- **API Testing 1:** [View Postman Collection / Test Suite]((https://docs.google.com/document/d/1bbxXBAxszahsBB1q4Tpj1RfvC1WsG-zUT52PFI7PT7E/edit?usp=sharing))
-- **API Testing 2:** [View Postman Collection / Test Suite]((https://docs.google.com/document/d/1bbxXBAxszahsBB1q4Tpj1RfvC1WsG-zUT52PFI7PT7E/edit?usp=sharing)](https://docs.google.com/document/d/1qGkSRfN_vJxKiw9dQzJ4_GJq1WqL9Etdg2q-N3qusDk/edit?usp=sharing)](https://docs.google.com/document/d/1qGkSRfN_vJxKiw9dQzJ4_GJq1WqL9Etdg2q-N3qusDk/edit?usp=sharing))
+- **Diagrams:** [View System, CRUD & RBAC Diagrams](https://docs.google.com/document/d/1LLPYiV2IG_u8lWGmDcS0JXQN92R0vcM4k9FAb-JvK0Q/edit?usp=sharing)
+- **API Testing 1:** [View Postman Collection / Test Suite](https://docs.google.com/document/d/1bbxXBAxszahsBB1q4Tpj1RfvC1WsG-zUT52PFI7PT7E/edit?usp=sharing)
+- **API Testing 2:** [View Postman Collection / Test Suite](https://docs.google.com/document/d/1qGkSRfN_vJxKiw9dQzJ4_GJq1WqL9Etdg2q-N3qusDk/edit?usp=sharing)
 ---
 
 ## Tech Stack
